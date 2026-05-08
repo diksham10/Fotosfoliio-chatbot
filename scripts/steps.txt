@@ -1,0 +1,278 @@
+# Fotosfolio Help Documentation
+
+---
+
+## 📁 PHOTOS & GALLERY
+
+---
+
+### How to Create a Gallery
+
+**Steps:**
+1. Click on **"Gallery"** in the left sidebar.
+2. Click the **"Add Gallery"** button.
+3. Click on the **"Enter Event Name"** input field and type your event name.
+4. Click on the **"Event Type"** dropdown and select your event type (e.g., **Wedding**).
+5. Click on the **"Shoot Date"** input field and select the date.
+6. Click on the upload area that says **"Drag image here or click to select"**.
+7. Select the image file you want to use as the gallery cover.
+8. Click **"Save Changes"**.
+9. Click **"Add"** to finalize and create the gallery.
+
+---
+
+### How to Add Photos
+
+**Steps:**
+1. Click on **"Gallery"** in the left sidebar.
+2. Click on the gallery you want to add photos to.
+3. Click the **"Create Album"** button.
+4. Click on the **"Enter Album Name"** input field and type your album name.
+5. Click **"Upload Cover Photo"** and select an image file for the album cover.
+6. Click **"Save Changes"**.
+7. Click **"Submit"** to create the album.
+8. Click on the album you just created.
+9. Click the **"Upload"** button.
+10. Select the photo files you want to upload to the album.
+
+---
+
+### How to Delete a Single Photo
+
+**Steps:**
+1. Open the album containing the photo you want to delete.
+2. Click the **"Select Files"** button.
+3. Click on the photo you want to delete to select it.
+4. Click the **delete (trash) icon** that appears on the selected photo.
+5. Click **"Delete"** to confirm.
+
+---
+
+### How to Delete Multiple Photos
+
+**Steps:**
+1. Open the album containing the photos you want to delete.
+2. Click the **"Select Files"** button.
+3. Click on each photo you want to delete to select them.
+4. Click the **delete (trash) icon** that appears in the toolbar.
+5. Click **"Delete"** to confirm deletion of all selected photos.
+
+---
+
+### How to Download a Single Photo or Multiple Photos
+
+**To download a single photo:**
+1. Open the album containing the photo you want to download.
+2. Hover over the photo you want to download.
+3. Click the **download** icon that appears on the photo.
+
+**To download multiple photos:**
+1. Open the album containing the photos you want to download.
+2. Click the **"Select Files"** button at the top right of the album container.
+3. Click on each photo you want to download to select them.
+4. Click the **"Download"** button at the top right of the album container.
+5. Click **"Save"** to save the downloaded files to your device.
+
+---
+
+### How to Move Photos from One Album to Another
+
+**Steps:**
+1. Open the album from which you want to move the photos.
+2. Click the **"Select Files"** button at the top right of the album container.
+3. Click on each photo you want to move to select them.
+4. Click the **"Move"** button at the top right of the album container.
+5. Search for and select the destination album.
+6. Click on the **destination album name** to confirm your selection.
+7. Click **"Move Files"**.
+8. Click **"Continue"** to finalize the move.
+
+---
+
+### How to Download an Album
+
+**Steps:**
+1. Click on **"Gallery"** in the left sidebar.
+2. Click on the gallery that contains the album you want to download.
+3. Click the **three dots (⋮)** icon at the top right corner of the album container.
+4. Click the **"Download"** button.
+5. Click **"Create Zip"** to package all the photos in the album into a ZIP file.
+6. Once the ZIP file is ready, it will be downloaded to your device.
+
+---
+
+### How to Delete an Album
+
+**Steps:**
+1. Click on **"Gallery"** in the left sidebar.
+2. Click on the gallery that contains the album you want to delete.
+3. Click the **three dots (⋮)** icon at the top right corner of the album container.
+4. Click on **"Delete Album"**.
+5. Click **"Delete Permanently"** to confirm.
+
+---
+
+### How to Update an Album Name
+
+**Steps:**
+1. Click on **"Gallery"** in the left sidebar.
+2. Click on the gallery that contains the album you want to rename.
+3. Click the **three dots (⋮)** icon at the top right corner of the album container.
+4. Click on **"Edit Album"**.
+5. Clear the existing name and type the new album name in the **"Enter Album Name"** field.
+6. Click **"Save Changes"**.
+
+---
+
+### How to Customize a Gallery
+
+**Steps:**
+1. Click on **"Gallery"** in the left sidebar.
+2. Click on the gallery you want to customize.
+3. Click on **"Customize Gallery"**.
+4. Use the customization options available at the top of the page to adjust the gallery's appearance and settings as desired.
+
+---
+
+### How to Share a Gallery
+
+**Steps:**
+1. Click on **"Gallery"** in the left sidebar.
+2. You will see a list of your galleries, each with a shareable link beside it.
+3. Click the **copy link** button next to the gallery you want to share and send the link to your clients.
+
+**Alternatively, to share via QR code:**
+1. Click on the gallery you want to share.
+2. Click the **"Share"** button at the top right corner of the gallery.
+3. You will see a **QR code** that you can share with your clients, as well as the gallery URL.
+
+---
+
+### How to Delete a Gallery
+
+**Steps:**
+1. Click on **"Gallery"** in the left sidebar.
+2. Click the **"Delete"** button on the right side of the gallery you want to delete.
+3. Click **"Delete"** to confirm.
+
+---
+
+### How to Increase or Add Storage
+
+**Steps:**
+1. Click on **"Workspace"** in the left sidebar.
+2. Click on **"Add Storage"** in the storage container.
+3. Click on the **"Select Storage Plan"** dropdown and choose your desired plan.
+4. Click on the **"Select Timeline"** dropdown and choose your desired billing timeline.
+5. Click **"Pay Now"**.
+6. You will be redirected to the payment gateway — complete the payment.
+
+**Alternatively, via Settings:**
+1. Click on **"Settings"** in the left sidebar.
+2. Click on **"Storage Settings"**.
+3. Click **"Pick Storage"** and select your desired plan.
+4. Click **"Select Timeline"** and choose your desired billing timeline.
+5. Click **"Pay Now"** and complete the payment.
+
+---
+
+## 📂 PORTFOLIO
+
+---
+
+### How to Create a Portfolio
+
+**Steps:**
+1. Click on **"Portfolio"** in the left sidebar.
+2. Browse the available templates and click **"Use This Template"** on the one you prefer.
+3. Click on **"Home"** to edit the home section, then click **"Save"**.
+4. Click on **"Story"**, then click **"Edit Content"**.
+5. Click **"Create Your First Story"**, fill in the details, and click **"Save Story"**.
+6. Click on **"Portfolio Albums"** to link or manage your albums.
+7. Click on **"About"** to edit your about section.
+8. Click on **"Message"** to configure your contact or message section.
+9. Once you are satisfied with all sections, click **"Publish"** to make your portfolio live on the web.
+
+---
+
+## 🔗 LINK-UP & SOCIAL MEDIA
+
+---
+
+### How to Link Social Media to Fotosfolio
+
+**Steps:**
+1. Click on **"Link-Up"** in the left sidebar.
+2. Click the **"Edit"** button.
+3. Add your **name**, **profile picture**, and **cover image**.
+4. Add your social media profile URLs in the **"Social Links"** section.
+5. Click **"Save Changes"**.
+
+---
+
+## 📋 FORMS
+
+---
+
+### How to Build a Booking Form
+
+**Steps:**
+1. Click the **nine-dot apps drawer** icon at the top right corner of the screen.
+2. Click on **"Booking Form"**.
+3. Click **"Start Building"**.
+4. Select the form type (e.g., **"Event Booking"** for specific event bookings).
+5. Fill in the required fields such as:
+   - Heading text
+   - Event name
+   - Event date
+   - Full name
+   - Email address
+6. Click **"Save Form"**.
+7. Click **"Share"** to get a shareable link or QR code for the form.
+
+> **Optional — Add a Payment QR Code to the Form:**
+> 1. Go to **"Settings"** in the left sidebar.
+> 2. Click on **"Payment Settings"**.
+> 3. Upload your payment QR code in the **"Payment QR Code"** section.
+> The QR code will then be displayed within your booking form.
+
+---
+
+## ⚙️ ACCOUNT & SETTINGS
+
+---
+
+### How to Change Profile Details or Password
+
+**Steps:**
+1. Click on **"Settings"** in the left sidebar.
+2. Click on **"Account Settings"**.
+3. Update your profile information such as name, email, and profile picture as needed.
+4. To change your password, fill in the password change fields.
+5. Click **"Save Changes"** to apply the updates.
+
+> **Note:** You can also permanently delete your account from this page.
+
+---
+
+### How to Add a Passkey, Two-Factor Authentication (2FA), or Security Question
+
+**Steps:**
+1. Click on **"Settings"** in the left sidebar.
+2. Click on **"Password & Authentication"**.
+3. You will find options to set up a **Passkey**, **Two-Factor Authentication (2FA)**, and a **Security Question**.
+4. Enable and configure your desired security option.
+
+---
+
+### How to Set Up a Subdomain
+
+**Steps:**
+1. Click on **"Settings"** in the left sidebar.
+2. Click on **"Subdomain Configuration"**.
+3. Choose your desired subdomain and follow the on-screen instructions.
+4. Click **"Pay Now"** to complete the subdomain purchase and setup.
+
+---
+
+*Last updated: 2026-05-07 | Maintained by: Admin*
